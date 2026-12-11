@@ -1,0 +1,10 @@
+# Python 3.12+. CUDA PyTorch and torchvision must be a matching pair.
+# LeRobot constrains their compatible version ranges; keep the resolved
+# run_manifest.json and environment_freeze.txt with your results.
+lerobot[smolvla,libero]==0.6.1
+hf-libero==0.1.4
+mujoco==3.3.7
+num2words==0.5.14
+imageio[ffmpeg]>=2.34,<3
+pandas>=2.2,<4
+matplotlib>=3.8,<4
