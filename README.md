@@ -35,8 +35,8 @@ All deadlines are MSK 23:59.
 | HW  | Task                                       | Release | Soft | Hard |
 | --- | ------------------------------------------ | ------: | ---: | ---: |
 | HW1 | CLAP→CLIP adapter                          | 15.11.2026 | 29.11.2026 | 01.12.2026 |
-| HW2 | Multimolad encoder                         | 01.12.2026 | 13.12.2026 | 18.12.2026 |
-| HW3 | RL fine-tuning of a vision-language policy |       - |    - |    - |
+| HW2 | Multimodal encoder                         | 01.12.2026 | 13.12.2026 | 18.12.2026 |
+| HW3 | VLA evaluation and fine-tuning             | 12.12.2026 |    - | 19.12.2026 |
 
 ## Grading
 
